@@ -6,6 +6,7 @@
       "description": "ag, renovate and e7npm tooling: Monday",
       "matchRepositories": [
         "andreigec/ag-*",
+        "andreigec/tooling",
         "andreigec/renovate",
         "andreigec/eslint-config-e7npm"
       ],

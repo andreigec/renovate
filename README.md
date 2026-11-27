@@ -16,7 +16,7 @@ Updates run once a week per repo, staggered by day (Australia/Melbourne):
 
 | Day       | Repos                                                        |
 | --------- | ------------------------------------------------------------ |
-| Monday    | `ag-*`, `renovate`, `eslint-config-e7npm`                    |
+| Monday    | `ag-*`, `tooling`, `renovate`, `eslint-config-e7npm`         |
 | Wednesday | `analytica.click`, `analytica.click.gh`, `surveyfoundry.com` |
 | Friday    | everything else                                              |
 
