@@ -16,7 +16,7 @@ onlyBuiltDependencies:
   - re2
 catalog:
   cross-env: '10.1.0'
-  eslint-config-e7npm: '0.1.77'
+  eslint-config-e7npm: '0.1.78'
   oxfmt: '0.77.0'
   oxlint: '1.92.0'
   renovate: '44.221.6'
