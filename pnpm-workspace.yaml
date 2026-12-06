@@ -17,6 +17,6 @@ onlyBuiltDependencies:
 catalog:
   cross-env: '10.1.0'
   eslint-config-e7npm: '0.1.78'
-  oxfmt: '0.77.0'
-  oxlint: '1.92.0'
-  renovate: '44.221.6'
+  oxfmt: '0.81.0'
+  oxlint: '1.96.0'
+  renovate: '44.264.1'
