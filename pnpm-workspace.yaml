@@ -19,4 +19,4 @@ catalog:
   eslint-config-e7npm: '0.1.78'
   oxfmt: '0.77.0'
   oxlint: '1.92.0'
-  renovate: '44.221.6'
+  renovate: '45.14.1'
